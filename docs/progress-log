@@ -1,0 +1,4 @@
+## 2026-12-06
+Deployed the first Wazuh agent (Windows 11, v4.14.10) and confirmed it reports to the manager.
+
+![Wazuh agent active]
